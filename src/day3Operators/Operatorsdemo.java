@@ -21,11 +21,13 @@ public class Operatorsdemo {
        // System.out.println(j);
         Scanner sc= new Scanner(System.in);
         System.out.println("Please enter the person age");
-        int age =sc.nextInt();if(age<=100) {
+        int age =sc.nextInt();
+        if(age<=100) {
         if(age>=0) {
         String confirmations=(age>=18) ? "elegeble to drink" : "Not-elegeble";
         System.out.println(confirmations);}
-	}else {System.out.println("Enter the age reality number ");
+	}else {
+		System.out.println("Enter the age reality number ");
 		}
 	}
 
